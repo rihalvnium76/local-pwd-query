@@ -4,10 +4,14 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
+.pi/
+pi-session-*
+AGENTS.local.md
+
 # cli.py 按默认参数生成的前端数据与明文源数据
 /lib/
 /data/
 /data.toml
 /token.toml
 # 本地存放源数据的密钥目录
-/.secrets/
+.secrets/
